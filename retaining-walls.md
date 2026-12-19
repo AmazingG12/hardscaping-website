@@ -14,7 +14,7 @@
 
 Several types of retaining walls. Each one is designed for different conditions and landscaping needs:
 
-| Wall type       | Description                                          |    Benefit      |
+| Wall type       | Description        m                                      |    Benefit      |
 |----------------|----------------------------------------------------|------------------|
 | Stone Wall    | Built using natural stones            | Natural appearance    |
 | Brick wall         | COnstructed using bricks and mortar    | Traditional design |
